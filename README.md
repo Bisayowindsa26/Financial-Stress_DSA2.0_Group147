@@ -1,0 +1,1 @@
+The repository is a capstone project for DSA 2.0, Group 147, focused on financial stress. It includes a Jupyter notebook (financial_stress.ipynb) and an HTML version (financial stress.html). The project description names Ayodeji Olasunkanmi, Chukwubueze Fabian, and Bisayo Ohioma as contributors, along with others.
